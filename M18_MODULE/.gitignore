@@ -1,0 +1,9 @@
+# Data
+!data/**/.gitkeep
+
+
+# Python Files
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
