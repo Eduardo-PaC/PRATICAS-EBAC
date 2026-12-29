@@ -31,6 +31,8 @@ PARAMS = {
     "$top": "1000000"
     }
 
+    
+
 # Requisição GET para obter os dados da API do Banco Central do Brasil.
 rq_pix = rq.get(URL_PIX, params=PARAMS, timeout=30)
 rq_pix.raise_for_status()
