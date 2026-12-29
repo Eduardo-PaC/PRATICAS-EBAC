@@ -1,9 +1,13 @@
-# Data
-!data/**/.gitkeep
+# Dados (gerados ao executar o notebook)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
 
-
-# Python Files
-__pycache__/
-.ipynb_checkpoints/
+# Ambiente e lixo do Jupyter/Python
 .venv/
 .env
+__pycache__/
+.ipynb_checkpoints/
